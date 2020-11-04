@@ -1,4 +1,4 @@
-Whether you want something special on Valentine's Day, a baby shower to honor the parents-to-be, or a celebratory birthday party for a loved one, a [**photo booth rental in Dallas**](http://glowphotoboothrentals.com/how-to-make-your-holiday-better-with-a-photo-booth-rental-in-houston/) is a great way to show you care and to share your love. Check out amazing ways you can share the love by adding a photo booth to your special event today.
+Whether you want something special on Valentine's Day, a baby shower to honor the parents-to-be, or a celebratory birthday party for a loved one, a [**photo booth rental in Dallas**](http://glowphotoboothrentals.com/why-get-a-photo-booth-rental-in-dallas-for-your-prom/) is a great way to show you care and to share your love. Check out amazing ways you can share the love by adding a photo booth to your special event today.
 
 ![](http://glowphotoboothrentals.com/wp-content/uploads/2020/11/Photo-Booth-rental-in-Houston-900x1200.jpg)
 
