@@ -13,7 +13,7 @@ Baby showers are an ideal way to celebrate the new parents-to-be and the baby th
 
 Celebrate a special birthday by adding a customized photo booth rental in Dallas to the party! Create a cute background, photo frame, or animation that suits the style of the birthday honoree, and then capture the moments. 
 
-**Add a Photo Booth for Valentine's Day **
+**Add a Photo Booth for Valentine's Day**
 
 Get everyone in the mood for love by hiring one of the best Photo Booth Companies in Dallas to add a photo booth to your Valentine's Day party. Pick a romantic backdrop like a wall of roses, or a hearts animation, and pose for a pic with your loved ones to cherish the moment. 
 
